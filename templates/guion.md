@@ -52,3 +52,7 @@ con qué animación. Nada de adjetivos.
 - [ ] Cierra con una pregunta contestable en cinco palabras
 - [ ] No se solapa con ningún guion de tandas anteriores
 - [ ] Está asignado a un bloque: compartir o guardar
+- [ ] El hook nombra primero a una industria y dice qué gana quien nunca ha visto a la persona
+- [ ] La última frase cierra la idea (no termina en «y», «de», «que» ni a media lista)
+- [ ] Cada ejemplo que se dice tiene en «Se ve» qué se muestra y de dónde sale
+- [ ] Los nombres de producto y marca están verificados en su fuente oficial
