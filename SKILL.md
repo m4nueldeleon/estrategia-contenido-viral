@@ -164,6 +164,24 @@ Reglas de construcción en `references/METODOLOGIA.md` §5, estructura de cinco
 partes y criterio de valor en `references/VALOR.md`.
 Plantilla en `templates/guion.md`.
 
+### Reglas de todo video (7-dic-2026), a nivel guion
+
+- **Hook a una industria.** Quien lo ve probablemente nunca ha visto a la
+  persona: el hook le habla primero a una industria (restauranteros,
+  inmobiliarias, clínicas…), no a un nicho estrecho, y dice en los primeros
+  segundos qué gana si se queda.
+- **Inicio y cierre completos.** La primera línea arranca con la idea puesta y
+  la última la cierra: nunca termina en «y», «de», «que» ni a media lista. En
+  **Edición**: la última palabra completa y 0.18 s o más de aire al final.
+- **Cada ejemplo se ve.** Si la columna «Dices» pone un ejemplo, la columna
+  «Se ve» dice qué se muestra y de dónde sale: material real del negocio →
+  banco propio → stock con licencia → generado con IA. Si hay suscripción de
+  stock premium (Envato u otra), se busca ahí primero y se descarga a mano: sus
+  términos prohíben descargar con bots o scripts.
+- **Nombres verificados.** Cada nombre de producto o marca se revisa en su
+  fuente oficial antes de escribirlo en el guion o en la tarjeta. En
+  **Edición**: si se dice mal al grabar, el subtítulo lo escribe bien.
+
 ---
 
 ## Fase 6 · Reglas, calendario y medición

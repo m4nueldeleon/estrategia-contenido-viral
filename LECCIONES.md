@@ -3,6 +3,17 @@
 Qué pasó → qué se aprendió → qué regla cambió y en qué archivo. La más nueva arriba. Los casos completos
 viven en `casos/`; aquí solo queda lo que cambió la skill.
 
+## 7-dic-2026 · Reglas de todo video, a nivel guion
+
+- Qué pasó: al revisar videos de prueba, el autor encontró ganchos que no le decían nada a quien nunca lo había visto,
+  un video que terminaba con la última palabra cortada y fuera de contexto, ejemplos que se decían y no se veían y un
+  nombre de producto mal dicho que nadie corrigió. Pidió que ningún video, en ninguna skill, vuelva a salir así.
+- Qué se aprendió: varias de esas fallas nacen en el guion (el hook, la última frase, la columna «Se ve», el nombre
+  escrito) y la edición ya no las puede arreglar.
+- Qué regla cambió: SKILL.md Fase 5, «Reglas de todo video (7-dic-2026), a nivel guion» (hook a una industria, inicio
+  y cierre completos, cada ejemplo se ve con su fuente y stock premium descargado a mano, nombres verificados), y
+  cuatro casillas nuevas en el checklist de `templates/guion.md`.
+
 ## 21-oct-2026 · Actualización general de skills
 
 - Descripción reescrita al estándar (≤700 caracteres, lo esencial al inicio) con los mismos disparadores.
